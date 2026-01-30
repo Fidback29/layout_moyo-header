@@ -11,15 +11,11 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-}
 
-.logo {
-  margin-left: 50px;
+  padding-inline: 50px;
 }
 
 .navigation {
-  margin-left: 50px;
-  margin-right: 50px;
 }
 
 .navigation__list {
